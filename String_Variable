@@ -1,4 +1,4 @@
-           String is a variable used for textual expressions.
+           //String is a variable used for textual expressions.
 
             string sehir;
             sehir = "İstanbul";
